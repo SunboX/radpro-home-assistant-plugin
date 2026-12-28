@@ -14,3 +14,5 @@ By submitting a contribution to this repository, you agree that:
 You confirm that you have the right to submit the contribution under these terms.
 
 If you cannot agree to this, please do not submit the contribution.
+
+AI is welcome, see [AI_POLICY.md](AI_POLICY.md).
